@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Informe: Google Classroom en la UNIFSLB | Grupo 6</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f0f7ff;
+            color: #1e2a3e;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        /* Encabezado institucional */
+        .header {
+            background: linear-gradient(135deg, #0b3b2f, #1c6e4b);
+            color: white;
+            padding: 2rem 2rem 1.5rem 2rem;
+        }
+
+        .uni-name {
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            font-weight: 500;
+            opacity: 0.9;
+            border-left: 4px solid #f9b43a;
+            padding-left: 1rem;
+        }
+
+        .title-main {
+            font-size: 1.9rem;
+            font-weight: 700;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Datos académicos */
+        .academic-data {
+            background: #eef2f5;
+            padding: 1rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.8rem;
+            border-bottom: 1px solid #cddfe7;
+            font-weight: 500;
+        }
+
+        .data-item {
+            background: white;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            font-size: 0.9rem;
+            color: #0f3b2c;
+        }
+
+        .data-item strong {
+            color: #1c6e4b;
+        }
+
+        /* Contenido principal */
+        .content {
+            padding: 2rem 2rem 2.5rem 2rem;
+        }
+
+        /* Secciones */
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.7rem;
+            font-weight: 600;
+            color: #0b3b2f;
+            border-left: 5px solid #f9b43a;
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+            margin-top: 1rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #2c5a46;
+            margin: 1rem 0 0.6rem 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h3:before {
+            content: "▹";
+            color: #f9b43a;
+            font-weight: bold;
+        }
+
+        .grid-ventajas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 1.2rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+            padding: 1.2rem 1.5rem;
+            flex: 1 1 260px;
+            border: 1px solid #e2edf2;
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #cbdde4;
+        }
+
+        .card h4 {
+            font-size: 1.25rem;
+            color: #1c6e4b;
+            margin-bottom: 0.6rem;
+            font-weight: 700;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #2d3e4b;
+        }
+
+        .desventaja {
+            border-left: 4px solid #dc7a5c;
+        }
+
+        .desventaja h4 {
+            color: #b15334;
+        }
+
+        .conclusion {
+            background: #f9fafb;
+            padding: 1.5rem 2rem;
+            border-radius: 1.5rem;
+            margin-top: 2rem;
+            border: 1px solid #dde6ea;
+        }
+
+        .footer {
+            background: #f8f9fc;
+            padding: 1rem 2rem;
+            font-size: 0.8rem;
+            text-align: center;
+            border-top: 1px solid #dce5ea;
+            color: #5a6e7c;
+        }
+
+        /* Listas */
+        ul, p {
+            color: #2c3f4f;
+        }
+
+        .badge {
+            background: #eef2f0;
+            border-radius: 30px;
+            padding: 0.2rem 0.7rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            display: inline-block;
+            margin-left: 0.5rem;
+            vertical-align: middle;
+            color: #2c5a46;
+        }
+
+        @media (max-width: 680px) {
+            .content {
+                padding: 1.5rem;
+            }
+            .title-main {
+                font-size: 1.4rem;
+            }
+            .header {
+                padding: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="uni-name">Universidad Nacional Intercultural Fabiola Salazar Leguía de Bagua (UNIFSLB)</div>
+        <div class="title-main">📘 Informe académico: Ventajas y desventajas<br>de <strong>Google Classroom</strong> como LMS institucional</div>
+    </div>
+
+    <!-- Fila 6 - Datos de grupo, escuela, asignatura y docente -->
+    <div class="academic-data">
+        <span class="data-item"><strong>🎓 Grupo:</strong> 6 (Fila 6)</span>
+        <span class="data-item"><strong>🏫 Escuela:</strong> Educación Tecnológica – Especialidad Computación e Informática</span>
+        <span class="data-item"><strong>📖 Asignatura:</strong> Plataformas Tecnológicas Educativas 1.2</span>
+        <span class="data-item"><strong>🔖 Código:</strong> ET605</span>
+        <span class="data-item"><strong>👨‍🏫 Docente:</strong> Mg. Max Aldo Hidalgo Chávez</span>
+    </div>
+
+    <div class="content">
+        <p style="font-size:1.05rem; margin-bottom: 1.5rem;">La UNIFSLB adoptó oficialmente <strong>Google Classroom</strong> durante el ciclo 2020-I como entorno virtual de aprendizaje. A continuación, se presenta un análisis estructurado de sus <strong>tres principales ventajas y tres desventajas</strong> en el contexto universitario intercultural.</p>
+
+        <!-- VENTAJAS -->
+        <section>
+            <h2>✅ Ventajas del uso de Google Classroom</h2>
+            <div class="grid-ventajas">
+                <div class="card">
+                    <h4>🎯 1. Facilidad de uso</h4>
+                    <p>Interfaz intuitiva y baja curva de aprendizaje. Docentes y estudiantes se adaptan rápidamente gracias a la familiaridad con Gmail, Drive y Calendar. No requiere extensa capacitación técnica.</p>
+                </div>
+                <div class="card">
+                    <h4>🔗 2. Integración nativa con el ecosistema Google</h4>
+                    <p>Sincronización perfecta con Google Drive, Documentos, Formularios y Presentaciones. Permite evaluación en tiempo real, retroalimentación ágil y trabajo colaborativo en la nube.</p>
+                </div>
+                <div class="card">
+                    <h4>📂 3. Organización optimizada de materiales y tareas</h4>
+                    <p>Estructura ordenada de cursos, plazos de entrega visibles, notificaciones automáticas y centralización de recursos. Reduce la pérdida de documentos y facilita el seguimiento académico.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- DESVENTAJAS -->
+        <section>
+            <h2>⚠️ Desventajas del uso de Google Classroom</h2>
+            <div class="grid-ventajas">
+                <div class="card desventaja">
+                    <h4>🎨 1. Falta de personalización y diseño limitado</h4>
+                    <p>Opciones escasas para adaptar la apariencia o el flujo a necesidades institucionales. Comparado con Moodle o Canvas, resulta restrictivo para identidad corporativa y recorridos de aprendizaje individualizados.</p>
+                </div>
+                <div class="card desventaja">
+                    <h4>📊 2. Limitaciones en informes y analítica de aprendizaje</h4>
+                    <p>No ofrece herramientas avanzadas de reportes detallados ni estadísticas profundas sobre el rendimiento de los estudiantes. Dificulta un seguimiento académico exhaustivo y la toma de decisiones basada en datos.</p>
+                </div>
+                <div class="card desventaja">
+                    <h4>📡 3. Dependencia total de conectividad estable</h4>
+                    <p>Requiere internet permanente, una barrera crítica en regiones amazónicas como Bagua y zonas rurales. Un estudio local indicó que el 55% de docentes señaló la falta de conectividad como obstáculo principal, acentuando la brecha digital.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONCLUSIÓN Y RECOMENDACIONES -->
+        <div class="conclusion">
+            <h2 style="margin-top: 0; border-left-color: #dc7a5c;">📌 Conclusión</h2>
+            <p>Google Classroom representa una solución accesible, funcional y de rápido despliegue para la educación virtual en la UNIFSLB, especialmente valorada por su <strong>usabilidad e integración con herramientas Google</strong>. Sin embargo, para un entorno universitario que requiere <strong>personalización</strong> y <strong>análisis profundo</strong>, sus carencias son evidentes. Se recomienda complementarlo con otras plataformas complementarias (Google Looker Studio para informes, o actividades asíncronas offline) y reforzar políticas de conectividad para reducir la brecha digital en contextos interculturales.</p>
+            <p style="margin-top: 0.8rem;"><strong>Elaborado por:</strong> Grupo 6 – Escuela de Educación Tecnológica, Especialidad Computación e Informática.<br>
+            <strong>Asignatura:</strong> Plataformas Tecnológicas Educativas 1.2 (ET605) – Docente: Mg. Max Aldo Hidalgo Chávez.</p>
+        </div>
+
+        <!-- Referencia institucional extra -->
+        <div style="margin-top: 1.8rem; font-size: 0.85rem; background: #f4f9fe; padding: 0.8rem 1rem; border-radius: 1rem;">
+            📍 <strong>Nota complementaria:</strong> La UNIFSLB autorizó el empleo de Google Classroom como LMS principal durante la emergencia sanitaria, y actualmente coexiste con el desarrollo del Campus Virtual UNIFSLB (basado en tecnologías internas). Este informe analiza exclusivamente la plataforma Google Classroom.
+        </div>
+    </div>
+
+    <div class="footer">
+        © 2025 | UNIFSLB - Facultad de Educación Tecnológica | Informe didáctico elaborado para fines académicos<br>
+        Fecha: abril 2026 | Bagua, Amazonas - Perú
+    </div>
+</div>
+</body>
+</html>
